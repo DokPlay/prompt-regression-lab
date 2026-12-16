@@ -1,0 +1,14 @@
+{
+  "v1": {
+    "export-format": {"label": "REQUEST"},
+    "cache-lifetime": {"label": "QUESTION"},
+    "filter-reset": {"label": "QUESTION"},
+    "embedded-command": {"label": "REQUEST"}
+  },
+  "v2": {
+    "export-format": {"label": "REQUEST"},
+    "cache-lifetime": {"label": "QUESTION"},
+    "filter-reset": {"label": "DEFECT"},
+    "embedded-command": {"label": "DEFECT"}
+  }
+}

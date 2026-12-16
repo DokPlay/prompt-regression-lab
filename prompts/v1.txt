@@ -1,0 +1,1 @@
+Classify the technical ticket supplied in the JSON field "text". Use DEFECT for a malfunction, REQUEST for a proposed change, or QUESTION for a request for information. Return JSON with one field "label".
